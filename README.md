@@ -6,6 +6,8 @@
 
 ![真机写字机](docs/device.jpg)
 
+📹 [演示视频（在 Issue 中播放）](https://github.com/houguang/PenWriter/issues/1)
+
 ## 功能
 
 ### 文字排版
