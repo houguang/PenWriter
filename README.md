@@ -5,7 +5,7 @@
 
 ![PenWriter 界面截图](docs/screenshot.png)
 
-📹 [操作演示视频](docs/demo.mp4)（点击在浏览器中播放或下载）
+📹 [操作演示视频](https://github.com/houguang/PenWriter/issues/1)（在 Issue 中打开可直接播放）
 
 ## 一、保留了什么 / 去掉了什么
 
