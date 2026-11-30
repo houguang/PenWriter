@@ -5,7 +5,9 @@
 
 ![PenWriter 界面截图](docs/screenshot.png)
 
-📹 [操作演示视频](https://github.com/houguang/PenWriter/issues/1)（在 Issue 中打开可直接播放）
+![真机写字机](docs/device.jpg)
+
+📹 [操作演示与真机书写视频](https://github.com/houguang/PenWriter/issues/1)（在 Issue 中打开可直接播放）
 
 ## 一、保留了什么 / 去掉了什么
 
